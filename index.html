@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="把两个调度策略放回同一条仓储时间线。封路、停线、回充、订单承诺与多班次复盘。"
+    />
+    <title>仓潮 · AisleTide</title>
+    <link rel="icon" type="image/svg+xml" href="./mark.svg" />
+    <link rel="stylesheet" href="./warehouse.css" />
+  </head>
+  <body>
+    <div id="root">
+      <div class="load">
+        装载仓库路网… 请使用 <a href="https://lihuad421.github.io/aisletide/">在线版</a> 或通过项目目录的
+        npm start 启动。
+      </div>
+    </div>
+    <dialog id="modal" aria-labelledby="dialogHead"></dialog>
+    <input id="file" type="file" accept=".json,.csv" hidden />
+    <div id="notice" role="status" aria-live="polite"></div>
+    <script type="module" src="./console.js"></script>
+  </body>
+</html>

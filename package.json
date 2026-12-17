@@ -1,0 +1,17 @@
+{
+  "name": "aisletide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fork a warehouse shift without rewriting the dispatches already made. Reproducible multi-robot operations lab.",
+  "license": "MIT",
+  "type": "module",
+  "repository": "https://github.com/Lihuad421/aisletide",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test",
+    "bench": "node cli.js bench"
+  }
+}

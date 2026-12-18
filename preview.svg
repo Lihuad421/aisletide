@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1180 520" width="1180" height="520" font-family="Arial, Microsoft YaHei, sans-serif">
+<rect width="1180" height="520" rx="20" fill="#0b1824"/>
+<rect x="767" y="20" width="395" height="480" rx="13" fill="#132634"/>
+<text x="44" y="48" font-size="25" font-weight="700" fill="#ffc365">AISLETIDE    /    仓潮</text>
+<text x="481" y="46" font-size="16" font-weight="500" fill="#9fbbce">SYNTHETIC  073    ·    14:25 / 35:00</text>
+<svg x="24" y="68" width="724" height="424" viewBox="0 0 928 544">
+<defs>
+<pattern id="stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+<rect width="3" height="6" fill="#fc6b52" opacity=".26"/>
+</pattern>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+<rect x="1" y="1" width="30" height="30" rx="2" fill="#1b3040"/>
+</pattern>
+<pattern id="pallets" width="30" height="28" patternUnits="userSpaceOnUse">
+<rect x="1" y="1" width="27" height="25" rx="2" fill="#496276"/>
+<path d="M4 5H25 M5 17H13 M5 20H11" stroke="#8297a7" stroke-width="2"/>
+</pattern>
+<g id="box">
+<rect width="124" height="91" rx="6" fill="#122637" stroke="#7790a2" stroke-width="2"/>
+<g transform="translate(2 3)">
+<rect width="120" height="84" fill="url(#pallets)"/>
+</g>
+<rect x="39" y="28" width="46" height="30" rx="4" fill="#112433" stroke="#82a3b7"/>
+</g>
+</defs>
+<rect x="64" y="32" width="800" height="480" fill="url(#grid)"/>
+<g transform="translate(130 66)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">A1</text>
+</g>
+<g transform="translate(322 66)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">A2</text>
+</g>
+<g transform="translate(482 66)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">A3</text>
+</g>
+<g transform="translate(674 66)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">A4</text>
+</g>
+<g transform="translate(130 226)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">B1</text>
+</g>
+<g transform="translate(322 226)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">B2</text>
+</g>
+<g transform="translate(482 226)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">B3</text>
+</g>
+<g transform="translate(674 226)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">B4</text>
+</g>
+<g transform="translate(130 386)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">C1</text>
+</g>
+<g transform="translate(322 386)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">C2</text>
+</g>
+<g transform="translate(482 386)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">C3</text>
+</g>
+<g transform="translate(674 386)">
+<use href="#box" xlink:href="#box"/>
+<text x="62" y="49" font-size="19" fill="#d5edf7" text-anchor="middle">C4</text>
+</g>
+<g transform="translate(48 48)">
+<rect x="-15" y="-15" width="30" height="30" fill="#184643" stroke="#559483" rx="6"/>
+<path d="M-1 -11L-8 2H-1L-3 10 8 -3H1L4 -10Z" fill="#70d5b8"/>
+</g>
+<g transform="translate(48 112)">
+<rect x="-15" y="-15" width="30" height="30" fill="#184643" stroke="#559483" rx="6"/>
+<path d="M-1 -11L-8 2H-1L-3 10 8 -3H1L4 -10Z" fill="#70d5b8"/>
+</g>
+<g transform="translate(48 176)">
+<rect x="-15" y="-15" width="30" height="30" fill="#184643" stroke="#559483" rx="6"/>
+<path d="M-1 -11L-8 2H-1L-3 10 8 -3H1L4 -10Z" fill="#70d5b8"/>
+</g>
+<g transform="translate(48 240)">
+<rect x="-15" y="-15" width="30" height="30" fill="#184643" stroke="#559483" rx="6"/>
+<path d="M-1 -11L-8 2H-1L-3 10 8 -3H1L4 -10Z" fill="#70d5b8"/>
+</g>
+<g transform="translate(48 304)">
+<rect x="-15" y="-15" width="30" height="30" fill="#184643" stroke="#559483" rx="6"/>
+<path d="M-1 -11L-8 2H-1L-3 10 8 -3H1L4 -10Z" fill="#70d5b8"/>
+</g>
+<g transform="translate(48 368)">
+<rect x="-15" y="-15" width="30" height="30" fill="#184643" stroke="#559483" rx="6"/>
+<path d="M-1 -11L-8 2H-1L-3 10 8 -3H1L4 -10Z" fill="#70d5b8"/>
+</g>
+<g transform="translate(880 80)">
+<rect x="-14" y="-14" width="28" height="28" fill="#503e2e" stroke="#d6aa62" rx="4"/>
+<text x="17" y="6" fill="#f8bd63" font-size="17">P1</text>
+</g>
+<g transform="translate(880 208)">
+<rect x="-14" y="-14" width="28" height="28" fill="#503e2e" stroke="#d6aa62" rx="4"/>
+<text x="17" y="6" fill="#f8bd63" font-size="17">P2</text>
+</g>
+<g transform="translate(880 336)">
+<rect x="-14" y="-14" width="28" height="28" fill="#503e2e" stroke="#d6aa62" rx="4"/>
+<text x="17" y="6" fill="#f8bd63" font-size="17">P3</text>
+</g>
+<g transform="translate(880 464)">
+<rect x="-14" y="-14" width="28" height="28" fill="#503e2e" stroke="#d6aa62" rx="4"/>
+<text x="17" y="6" fill="#f8bd63" font-size="17">P4</text>
+</g>
+<polyline points="368,208 400,208 432,208 464,208 496,208 528,208 560,208 592,208 624,208 656,208 688,208 720,208 720,208 720,208 720,208 720,208 720,208 720,208 720,208" stroke="#b5ec70" stroke-width="4" opacity=".55" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <polyline points="720,208 720,208 720,208 720,208 720,208 720,208 720,208 720,208 720,208 720,208 720,208 720,176 752,176" stroke="#e3fff8" stroke-width="2.5" stroke-dasharray="5 6" fill="none"/>
+ <g transform="translate(880 208)">
+<rect x="-13" y="-13" width="26" height="26" rx="3" fill="none" stroke="#b5ec70" stroke-width="2"/>
+<circle r="4" fill="#b5ec70"/>
+</g>
+<g transform="translate(880 208)">
+ <rect x="-16" y="-16" width="60" height="32" rx="4" fill="url(#stripe)" stroke="#ff7b65" stroke-width="2"/>
+ <rect x="-15" y="-14" width="33" height="28" fill="#7a383a" rx="3"/>
+<path d="M-5 -6l12 12M7 -6L-5 6" stroke="#ffbca2" stroke-width="4"/>
+</g>
+<g data-robot="0" class="car" transform="translate(48 48)">
+ <title>R01 · 78 电量</title>
+ 
+ <rect x="-14" y="-12" width="28" height="27" rx="6" fill="#070c14"/>
+ <path d="M-12 -8V8M12 -8V8" stroke="#16222b" stroke-width="5"/>
+ <rect x="-12.5" y="-13" width="25" height="24" rx="6" fill="#51e5d4" stroke="#091c29" stroke-width="1.3"/>
+ <rect x="-6" y="-12" width="12" height="2.7" fill="#102636" rx="1"/>
+ <text x="0" y="5" font-weight="800" text-anchor="middle" font-size="14" fill="#102433">01</text>
+ </g>
+<g data-robot="1" class="car" transform="translate(464 240)">
+ <title>R02 · 125 电量</title>
+ 
+ <rect x="-14" y="-12" width="28" height="27" rx="6" fill="#070c14"/>
+ <path d="M-12 -8V8M12 -8V8" stroke="#16222b" stroke-width="5"/>
+ <rect x="-12.5" y="-13" width="25" height="24" rx="6" fill="#ffd06d" stroke="#091c29" stroke-width="1.3"/>
+ <rect x="-6" y="-12" width="12" height="2.7" fill="#102636" rx="1"/>
+ <text x="0" y="5" font-weight="800" text-anchor="middle" font-size="14" fill="#102433">02</text>
+ <rect x="-6" y="9" width="12" height="5" rx="1" fill="#fff4da" stroke="#0a1620"/>
+</g>
+<g data-robot="2" class="car" transform="translate(464 496)">
+ <title>R03 · 135 电量</title>
+ 
+ <rect x="-14" y="-12" width="28" height="27" rx="6" fill="#070c14"/>
+ <path d="M-12 -8V8M12 -8V8" stroke="#16222b" stroke-width="5"/>
+ <rect x="-12.5" y="-13" width="25" height="24" rx="6" fill="#93bdff" stroke="#091c29" stroke-width="1.3"/>
+ <rect x="-6" y="-12" width="12" height="2.7" fill="#102636" rx="1"/>
+ <text x="0" y="5" font-weight="800" text-anchor="middle" font-size="14" fill="#102433">03</text>
+ <rect x="-6" y="9" width="12" height="5" rx="1" fill="#fff4da" stroke="#0a1620"/>
+</g>
+<g data-robot="3" class="car" transform="translate(848 80)">
+ <title>R04 · 112 电量</title>
+ 
+ <rect x="-14" y="-12" width="28" height="27" rx="6" fill="#070c14"/>
+ <path d="M-12 -8V8M12 -8V8" stroke="#16222b" stroke-width="5"/>
+ <rect x="-12.5" y="-13" width="25" height="24" rx="6" fill="#fa9b82" stroke="#091c29" stroke-width="1.3"/>
+ <rect x="-6" y="-12" width="12" height="2.7" fill="#102636" rx="1"/>
+ <text x="0" y="5" font-weight="800" text-anchor="middle" font-size="14" fill="#102433">04</text>
+ <rect x="-6" y="9" width="12" height="5" rx="1" fill="#fff4da" stroke="#0a1620"/>
+</g>
+<g data-robot="4" class="car" transform="translate(304 496)">
+ <title>R05 · 144 电量</title>
+ 
+ <rect x="-14" y="-12" width="28" height="27" rx="6" fill="#070c14"/>
+ <path d="M-12 -8V8M12 -8V8" stroke="#16222b" stroke-width="5"/>
+ <rect x="-12.5" y="-13" width="25" height="24" rx="6" fill="#c7a6ff" stroke="#091c29" stroke-width="1.3"/>
+ <rect x="-6" y="-12" width="12" height="2.7" fill="#102636" rx="1"/>
+ <text x="0" y="5" font-weight="800" text-anchor="middle" font-size="14" fill="#102433">05</text>
+ </g>
+<g data-robot="5" class="car" transform="translate(720 208)">
+ <title>R06 · 130 电量</title>
+ <circle r="19" fill="none" stroke="#fff" stroke-dasharray="5 3" stroke-width="1.6"/>
+ <rect x="-14" y="-12" width="28" height="27" rx="6" fill="#070c14"/>
+ <path d="M-12 -8V8M12 -8V8" stroke="#16222b" stroke-width="5"/>
+ <rect x="-12.5" y="-13" width="25" height="24" rx="6" fill="#b5ec70" stroke="#091c29" stroke-width="1.3"/>
+ <rect x="-6" y="-12" width="12" height="2.7" fill="#102636" rx="1"/>
+ <text x="0" y="5" font-weight="800" text-anchor="middle" font-size="14" fill="#102433">06</text>
+ <rect x="-6" y="9" width="12" height="5" rx="1" fill="#fff4da" stroke="#0a1620"/>
+</g>
+</svg>
+<text x="799" y="69" font-size="15" font-weight="700" fill="#ffb279">P2   /   PACK STATION OFFLINE</text>
+<text x="799" y="123" font-size="35" font-weight="700" fill="#e9f1fa">保留 14 笔既有派单</text>
+<text x="799" y="158" font-size="17" font-weight="500" fill="#9fb5c5">08:20 后，只有新任务改用分流策略。</text>
+<text x="799" y="217" font-size="18" font-weight="500" fill="#fed088">A    先到先派</text>
+<text x="1053" y="217" font-size="20" font-weight="600" fill="#fed088">21 / 42</text>
+<rect x="799" y="233" width="326" height="10" fill="#243948" rx="5"/>
+<rect x="799" y="233" width="163" height="10" fill="#edbd6b" rx="5"/>
+<text x="799" y="288" font-size="18" font-weight="500" fill="#65e6cd">B    弹性分流</text>
+<text x="1053" y="288" font-size="20" font-weight="600" fill="#65e6cd">30 / 42</text>
+<rect x="799" y="304" width="326" height="10" fill="#243948" rx="5"/>
+<rect x="799" y="304" width="233" height="10" fill="#65e6cd" rx="5"/>
+<text x="799" y="361" font-size="15" font-weight="500" fill="#b8cad4">班末准时交付数    ·    追回 10，新增失约 1</text>
+<rect x="797" y="394" width="327" height="73" rx="10" fill="#30282a"/>
+<text x="814" y="424" font-size="17" font-weight="700" fill="#ffa890">W035     17:10   →   18:10</text>
+<text x="814" y="450" font-size="16" font-weight="500" fill="#e6c6bb">承诺 17:35 前交付，逾期 35 秒</text>
+</svg>
